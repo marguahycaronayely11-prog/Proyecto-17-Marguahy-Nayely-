@@ -4,7 +4,7 @@
 Repositorio con el código fuente de la simulación desarrollada en Google Colab.
 
 ## 📓 Código fuente
-- [Abrir cuaderno en Colab](https://colab.research.google.com/github/TU_USUARIO/TU_REPO/blob/main/TU_ARCHIVO.ipynb)
+- [Abrir cuaderno en Colab](https://colab.research.google.com/github/marguahycaronayely11-prog/Proyecto-17-Marguahy-Nayely-/blob/main/Proyecto17_Marguahy_Nayely.ipynb)
 
 ## 🎬 Video de demostración
 

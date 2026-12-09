@@ -11,3 +11,5 @@ Repositorio con el código fuente de la simulación desarrollada en Google Colab
 [![Ver video en YouTube](https://img.youtube.com/vi/_tiVgFKqu70/maxresdefault.jpg)](https://youtu.be/_tiVgFKqu70)
 
 ▶️ **[Haz clic aquí para ver la demostración en YouTube](https://youtu.be/_tiVgFKqu70)**
+
+👉 **[Descargar Informe_Proyecto17.pdf](https://github.com/marguahycaronayely11-prog/Proyecto-17-Marguahy-Nayely-/blob/main/Informe_Proyecto17.pdf)**
